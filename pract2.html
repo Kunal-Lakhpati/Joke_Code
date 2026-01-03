@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 
+        {
+            text-align: center;
+            color: blue;
+        }
+
+        h3 
+        {
+            color: red;
+            text-align: center;
+        }
+
+        h4 
+        {
+            color: green;
+            text-align: center;
+        }
+
+        .blink1 
+        {
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink 
+        {
+            0% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        button
+        {
+            align-items: center;
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Haha.....Joke</h1>
+    <hr>
+    <h3 class="blink1">Setup: <span id="getset"></span></h3>
+    <h4>PunchLine: <span id="getpunch"></span></h4>
+    <button onclick="window.location.reload()">New Joke</button>
+
+    <script src="./pract2.js"></script>
+</body>
+</html>
